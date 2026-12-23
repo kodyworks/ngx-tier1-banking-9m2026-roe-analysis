@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Raw copyrighted source PDFs (keep downloads local; see data/README.md)
+data/raw/*.pdf
+data/raw/*.PDF
+
+# Excel temp & lock files
+~$*.xlsx
+~$*.xls
+*.tmp
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# LaTeX build artifacts (if compiling custom reports locally)
+*.aux
+*.log
+*.out
+*.toc

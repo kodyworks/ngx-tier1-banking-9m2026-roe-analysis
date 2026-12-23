@@ -1,0 +1,11 @@
+# Core model & chart reproduction pipeline
+pandas>=2.0.0
+openpyxl>=3.1.0
+matplotlib>=3.6.0
+numpy>=1.24.0
+
+# Automated reconciliation & audit test suite
+pytest>=7.0.0
+
+# Optional: rebuild memo/NGX_Tier1_Banks_9M2026_Research_Memo.pdf via memo/build_memo.py
+# weasyprint>=60.0

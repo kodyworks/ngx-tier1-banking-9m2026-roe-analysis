@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this model, dataset, or research memo, please cite it as below."
+title: "NGX Tier-1 Banks (FUGAZ): 9M 2026 Post-Recapitalisation ROE, Earnings Quality & Macro Stress Analysis"
+authors:
+  - family-names: "Wahab"
+    given-names: "Sodiq Kayode"
+type: software
+date-released: 2026-12-23
+license: MIT
+keywords:
+  - Nigerian equities
+  - NGX
+  - FUGAZ
+  - Tier-1 banks
+  - DuPont analysis
+  - equity research
+  - macroeconomic stress test
+  - reproducible finance
+# Uncomment and update once pushed to GitHub:
+# repository-code: "https://github.com/<your-username>/ngx-tier1-banking-9m2026-roe-analysis"
